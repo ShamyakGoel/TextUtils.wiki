@@ -1,8 +1,12 @@
 # Welcome to the TextUtils wiki!
 ### Textutils is my attempt to reduce time in formatting sentences and paragraphs.
 Textutils have following features :-
-* Converting whole text to uppercase
-* Converting whole text to lowercase
-* Saving whole text to memory (browser chache)
-* Restoring whole text from memory (browser chache)
-
+* Converting text to uppercase
+* Converting text to lowercase
+* Saving text to memory (browser cache)
+* Restoring text from memory (browser cache)
+* Restoring text from a file (any extension except executable files.)
+* Saving text to file (in development)
+* Removing extra spaces from text
+* Copying text
+* Clearing text
